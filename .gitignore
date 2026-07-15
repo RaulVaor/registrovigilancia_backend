@@ -1,0 +1,17 @@
+#Entorno virtual
+venv/
+.venv/
+env/
+
+#Archivos compilados de Python
+__pycache__/
+*.pyc
+
+#Variables de entorno (Contraseñas, claves secretas)
+.env
+
+#Configuracion local de Pycharm
+.idea/
+
+# Base de datos SQLite, si es que tiene
+*.db
