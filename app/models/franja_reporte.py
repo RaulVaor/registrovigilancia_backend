@@ -21,7 +21,7 @@ class FranjaReporte(Base):
     estado_reporte = Column(Enum(EstadoReporte), default=EstadoReporte.pendiente, nullable=False)
 
     unidad = relationship("Unidad", back_populates="franjas")
-    registro = relationship("Registro", back_populates="franja", uselist=False)
+    registros = relationship("Registro", back_populates="franja", uselist=False)
 
     __table_args__ = (
         UniqueConstraint("unidad_id","hora_programada", name="uq_unidad_hora"),

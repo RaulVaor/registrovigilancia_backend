@@ -16,7 +16,7 @@ class UnidadVigilante(Base):
     creado_en = Column(DateTime, default=datetime.utcnow)
 
     unidad = relationship("Unidad", back_populates="vigilantes")
-    vigilante = relationship("Vigilante", back_populates="unidades")
+    vigilantes = relationship("Vigilante", back_populates="unidades")
 
     __table_args__ = (
         UniqueConstraint("unidad_id", "vigilante_id", name="uq_unidad_vigilante"),
