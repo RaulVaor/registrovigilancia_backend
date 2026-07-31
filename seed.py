@@ -41,7 +41,7 @@ if not centro:
 
 
 #---------------------Unidad--------------------
-unidad = db.query(Unidad).filter_by(nombre="unidad1").first
+unidad = db.query(Unidad).filter_by(username="unidad1").first()
 if not unidad:
     unidad = Unidad(
         nombre="Unidad1 - Puerta Emergencia",
@@ -52,7 +52,7 @@ if not unidad:
     db.add(unidad)
     db.commit()
     db.refresh(unidad)
-    print(f"Unidad creada: {unidad.nombre} (ususario: {unidad.username} / contraseña: {hash_password()})")
+    print(f"Unidad creada: {unidad.nombre} (ususario: {unidad.username} / contraseña: a113)")
 #-----------------------------------------------
 
 
